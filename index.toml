@@ -1,0 +1,133 @@
+hash-format = "sha256"
+
+[[files]]
+file = "mods/Apotheosis-1.20.1-7.4.8.jar"
+hash = "5ed8c17cf62837bb649d1054e3e4fe93c4d9bdec98fe9f332e2637a260da30da"
+
+[[files]]
+file = "mods/ApothicAttributes-1.20.1-1.3.7.jar"
+hash = "68487b11c0d4e2f67a85f2b04bf65e99ac15294f2923f4391f83e9542293187a"
+
+[[files]]
+file = "mods/Croptopia-1.20.1-FORGE-4.0.1.jar"
+hash = "bbd35cbdbe8b9d20a70ab79a42781a82f19f51de068861c431879becbce66d28"
+
+[[files]]
+file = "mods/DungeonsArise-1.20.x-2.1.58-release.jar"
+hash = "f8f1254dbe7ed7c1d5403f20361a36f0d0587c82b71313e3f427c7f1ce7c8a90"
+
+[[files]]
+file = "mods/EasySteel-Forge-1.20.1-1.7.9.jar"
+hash = "03060d41124fb9c3dcda16f278d79fe4b440144eb4107fcc5cb76d6c4d42bd46"
+
+[[files]]
+file = "mods/EpheroLib-1.20.1-FORGE-1.2.0.jar"
+hash = "8924a015f28348c806e6680addc2d5a8bcaf8439dd51ce48ce3b2f2b0e522407"
+
+[[files]]
+file = "mods/ImmediatelyFast-Forge-1.5.5+1.20.4.jar"
+hash = "82db19cc65b5c11a444498fb4b8cbcb0393c043e794cb5bf368631a0af765035"
+
+[[files]]
+file = "mods/Patchouli-1.20.1-85-FORGE.jar"
+hash = "05f7b5d52f6b8f0fd7f8b4822fa07a192d1394d83a264309c9d221d6d4fd21c5"
+
+[[files]]
+file = "mods/Placebo-1.20.1-8.6.3.jar"
+hash = "1cdf906cfbcbb5e5be2ef1bb721f79a24b01bd2ac559c8cdbfb7693f62421571"
+
+[[files]]
+file = "mods/UndergroundBunkers-1.0.5-1.20.x-forge.jar"
+hash = "b9f9a25648f6abf3747c4f1e9c0a0438baac474c71ad5b0981a8613481982d58"
+
+[[files]]
+file = "mods/alltheleaks-1.1.6-1.20.1-forge.jar"
+hash = "6f5ad3c243b7425e181a61e973d31c7c415dd467e49638d3c5c2ffd25142dca0"
+
+[[files]]
+file = "mods/architectury-9.2.14-forge.jar"
+hash = "218b471d0b8a1f6cda14cfc1beb9eeb0df54304500acc6c5613d9b88ec65d9af"
+
+[[files]]
+file = "mods/born_in_chaos_[Forge]1.20.1_1.7.5.jar"
+hash = "9f242f4f3330f3d0d985f5f3ce9a92fe09016ff9c6162252f201d17009b28d7d"
+
+[[files]]
+file = "mods/clanging-howl-[Forge]_1.20.1_1.1.0.jar"
+hash = "451fb79e2634d59b2bd9443bb4a28aa528c2123c2e6ee0f67a59318683d89774"
+
+[[files]]
+file = "mods/coroutil-forge-1.20.1-1.3.7.jar"
+hash = "11448808a42c17425cf2ea39701841008683d6ad6e2838a34eef0253251a870f"
+
+[[files]]
+file = "mods/curios-forge-5.14.1+1.20.1.jar"
+hash = "1e817919a35b37cf30524aaec73f0ca5130452f23f168f844854df282eb8e51f"
+
+[[files]]
+file = "mods/dungeons_and_combat-1.2.4-forge-1.20.1.jar"
+hash = "8c01a97da60dbbc9772147f14f0992e9da8d46868b715dbd95477a505229b255"
+
+[[files]]
+file = "mods/entityculling-forge-1.12.2-mc1.20.1.jar"
+hash = "d82f6350b6e4b5ac48d4054ad5a54469ab14f019040e9053f38c192b4b1adc9d"
+
+[[files]]
+file = "mods/fallingtrees-forge-mc1.20-0.13.2-SNAPSHOT.jar"
+hash = "6b4853214c5cc156b187b86162df2db028c0ddcf90380fa1897068cde2622de1"
+
+[[files]]
+file = "mods/ferritecore-6.0.1-forge.jar"
+hash = "9c2c9396a49e796d88497758caa4637d2bcbb433c318e2dd9cebcffbaf0f6c54"
+
+[[files]]
+file = "mods/geckolib-forge-1.20.1-4.8.6.jar"
+hash = "6a7b96faf47ff6f925a0934795a3a61fca098fb82881f5be5b48bb6e18ab4019"
+
+[[files]]
+file = "mods/globalxp-forge-1.20.1-1.12.jar"
+hash = "c06b67f0ee4a12cdcfd5048112049cadeaed6b374f8b4a4c098c6f217bf0ba5d"
+
+[[files]]
+file = "mods/immersive_armors-1.7.3-1.20.1-forge.jar"
+hash = "636dfd06a6d82d08ba2ac1897d746193e37edcf56214c8a201760566a64e072f"
+
+[[files]]
+file = "mods/jei-1.20.1-fabric-15.56.0.205.jar"
+hash = "04192127fabae017db87102dc3f97b99fb0a2112c82aea1e2e31c531986748a5"
+
+[[files]]
+file = "mods/lithostitched-forge-1.20.1-1.4.12.jar"
+hash = "9a35a29c05b4318f90ee71b084c8c3a55c9a755b8643262c54288257f7b62adc"
+
+[[files]]
+file = "mods/modernfix-forge-5.28.9+mc1.20.1.jar"
+hash = "2f328aac0c3f1610cb09ee1d995d20b744b0fecf2b213502bb64a179ba7bb23a"
+
+[[files]]
+file = "mods/pandalib-forge-mc1.20-0.5.2-SNAPSHOT.jar"
+hash = "1595c586e9c3e7e9a455d23b1686cc82f8d9e11578efd86a10a7031995301390"
+
+[[files]]
+file = "mods/pmmo-1.20.1-1.7.43.jar"
+hash = "4be5cf30b4bb55fac40553f289f9ff885492ff53860a7e20fa55a2ba1bcceff9"
+
+[[files]]
+file = "mods/sophisticatedbackpacks-1.20.1-3.26.22.2264.jar"
+hash = "b20930c71bc7f78df68289d8fa44299114687ae2b060a90e36d8f2a9494d742b"
+
+[[files]]
+file = "mods/sophisticatedcore-1.20.1-1.5.42.2509.jar"
+hash = "e68b948fe5174aa1e149441e6efdb1e593cd6b6a6774049d611a7eecca1c0668"
+
+[[files]]
+file = "mods/tectonic-3.0.17-forge-1.20.1.jar"
+hash = "c6de479b27cf090510de3f029918afc9fe17226981bd703e0002f7a25f4d8969"
+
+[[files]]
+file = "mods/threateningly_mobs-1.1.1-forge-1.20.1.jar"
+hash = "c67640d6c41f24a28d0b2d2a48dd6014b24242ef1b1e4d6fda349d48df48c5a6"
+
+[[files]]
+file = "mods/zombieawareness-1.20.1-1.13.1.jar"
+hash = "4f5104f7d29e1d065364d2483885f3751da2bef09a734cead2fce81c82c46586"
