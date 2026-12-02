@@ -129,5 +129,13 @@ file = "mods/threateningly_mobs-1.1.1-forge-1.20.1.jar"
 hash = "c67640d6c41f24a28d0b2d2a48dd6014b24242ef1b1e4d6fda349d48df48c5a6"
 
 [[files]]
+file = "mods/unsup.ini"
+hash = "75a68a5e97cead41aa8f64380a235483c466a561cc7166ca927e3b5b35f5c7c8"
+
+[[files]]
+file = "mods/unsup.jar"
+hash = "427f36457ea7d31838dfdfb329ae5727a95fa76e71f351eaf776a8a82bdb2acf"
+
+[[files]]
 file = "mods/zombieawareness-1.20.1-1.13.1.jar"
 hash = "4f5104f7d29e1d065364d2483885f3751da2bef09a734cead2fce81c82c46586"
